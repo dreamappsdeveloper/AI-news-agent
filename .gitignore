@@ -1,0 +1,19 @@
+# Ignore secrets file (keeps your credentials safe!)
+secrets.py
+
+# Ignore log and data files
+*.log
+*.txt
+*.json
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
